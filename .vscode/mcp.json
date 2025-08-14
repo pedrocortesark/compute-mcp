@@ -1,0 +1,15 @@
+{
+    "inputs": [],
+    "servers": {
+        "rhinoComputeMcp": {
+            "type": "stdio",
+            "command": "dotnet",
+            "args": [
+                "run",
+                "--project",
+                "C:\\Users\\pedro.cortes\\source\\compute-mcp\\src\\RhinoComputeMCP.csproj"
+            ],
+            "env": {}
+        }
+    }
+}
