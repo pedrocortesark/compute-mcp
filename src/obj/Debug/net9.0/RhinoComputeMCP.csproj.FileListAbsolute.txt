@@ -57,3 +57,4 @@ C:\Users\pedro.cortes\source\compute-mcp\src\obj\Debug\net9.0\RhinoComputeMCP.pd
 C:\Users\pedro.cortes\source\compute-mcp\src\obj\Debug\net9.0\RhinoComputeMCP.genruntimeconfig.cache
 C:\Users\pedro.cortes\source\compute-mcp\src\obj\Debug\net9.0\ref\RhinoComputeMCP.dll
 C:\Users\pedro.cortes\source\compute-mcp\src\bin\Debug\net9.0\Microsoft.Extensions.Http.dll
+C:\Users\pedro.cortes\source\compute-mcp\src\obj\Debug\net9.0\RhinoComputeMCP.sourcelink.json

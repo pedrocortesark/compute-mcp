@@ -10,7 +10,8 @@ var builder = Host.CreateEmptyApplicationBuilder(settings: null);
 builder.Services
     .AddMcpServer()
     .WithStdioServerTransport()
-    .WithTools<ComputeTools>();
+    .WithTools<ComputeTools>()
+    .WithTools<MeshTools>();
 
 builder.Services.AddHttpClient();
 builder.Services.AddSingleton<IComputeService, ComputeService>();
